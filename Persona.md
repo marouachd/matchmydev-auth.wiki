@@ -5,11 +5,11 @@
 1. Have to retype ID at each connection
 1. Don't want automatic disconnection
 ### Goals
-Sign up
-Log in and log out
-Secured authentication
-Can see on their account the name and role (manager)
-On their account, can : publish and update a project, research IT profiles, contact IT profiles with PM, specify if a project is urgent, recommand IT profiles, recommand a skills on IT profiles, validate IT profiles self-assessment on non-technical skills
+* Sign up
+* Log in and log out
+* Secured authentication
+* Can see on their account the name and role (manager)
+* On their account, can : publish and update a project, research IT profiles, contact IT profiles with PM, specify if a project is urgent, recommand IT profiles, recommand a skills on IT profiles, validate IT profiles self-assessment on non-technical skills
 
 
 ## IT profiles
