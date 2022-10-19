@@ -11,6 +11,7 @@ Secured authentication
 Can see on their account the name and role (manager)
 On their account, can : publish and update a project, research IT profiles, contact IT profiles with PM, specify if a project is urgent, recommand IT profiles, recommand a skills on IT profiles, validate IT profiles self-assessment on non-technical skills
 
+
 ## IT profiles
 ### Frustration
 1. Can't change or get back identifier
@@ -24,6 +25,7 @@ On their account, can : publish and update a project, research IT profiles, cont
 * Can see on their account the name and role (IT rofiles)
 * On their account, can : specify if they are avaible or not, self-assessment, research projects, candidate on projects, contact a Manager with PM
 
+
 ## HR
 ### Frustration
 1. Can't change or get back identifier
@@ -36,6 +38,7 @@ On their account, can : publish and update a project, research IT profiles, cont
 * Secured authentication
 * Can see on their account the name and role (HR)
 * On their account, can : create a profile with its non-technical skills,  access to the reportings, initialize access
+
 
 ## Tech Leads
 ### Frustration
