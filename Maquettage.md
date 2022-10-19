@@ -1,5 +1,9 @@
-## What is a Mock up ?
-A mock up will precisely describe a projects user interface. There is 2 mains steps : zoning and  wireframe. 
+## What is a maquettage ?
+A mock up will precisely describe a projects user interface. There is 4 main steps : 
+* Zoning
+* Wireframe
+* Mock Up
+* Prototyping
 
 ## Step #1 : zoning
 We decide where main zones of our future interface will be (ex : the menu, an introduction, the products, the footer). We formalize it with a scheme, that will only display solid blocs with relevant names to show the area where our elements will stand on the screen.
