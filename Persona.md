@@ -1,1 +1,2 @@
-Décrire les 4 persona brièvement
+## Manager
+### Frustration
