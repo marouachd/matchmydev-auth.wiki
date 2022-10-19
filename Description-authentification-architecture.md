@@ -16,5 +16,5 @@ department .
 6. The server then gives the application the reliable information that the user is authenticated with hit.
 
 -Third layer is named Data:
-Names and passwords stocked in the bas Data of all users of the application.
+Names and passwords stocked in the database of all users of the application.
  
