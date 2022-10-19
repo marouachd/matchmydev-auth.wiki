@@ -22,7 +22,7 @@
 * Sign up
 * Log in and log out
 * Secured authentication
-* Can see on their account the name and role (IT rofiles)
+* Can see on their account the name and role (IT profiles)
 * On their account, can : specify if they are avaible or not, self-assessment, research projects, candidate on projects, contact a Manager with PM
 
 
