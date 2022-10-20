@@ -18,4 +18,5 @@ department .
 # -Third layer is named Data:
 Names and passwords stocked in the database of all users of the application.
  
+## Schema
 ![20221019_165159](https://user-images.githubusercontent.com/113924387/196726947-cc988b9d-ab3b-405f-8b1e-258104d4e1fe.jpg)
