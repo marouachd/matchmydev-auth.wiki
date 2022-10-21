@@ -33,6 +33,6 @@ Is a formal meeting between a Scrum team member that includes a scrum master, a 
 
 ### Retrospective
 
-Sprint Retrospective meeting happens after the [Sprint Review meeting](https://agilemania.com/blog/what-is-sprint-planning/). Sprint Retrospective is the last meeting of the sprint or cycle. The scope of actual improvement gets discussed regarding people & relations, processes & practices, and the Definition of Done. It can also be called an improvement meeting conducted to identify the potential errors and mistakes in the past and correct them.
+Sprint Retrospective meeting happens after the Sprint Review meeting. Sprint Retrospective is the last meeting of the sprint or cycle. The scope of actual improvement gets discussed regarding people & relations, processes & practices, and the Definition of Done. It can also be called an improvement meeting conducted to identify the potential errors and mistakes in the past and correct them.
 
 >> Sprint Review focuses on the product, while Sprint Retrospective focuses on the process. Sprint Review is concerned primarily with optimizing and maximizing product value, whereas Sprint Retrospective is involved with people, processes, and tools.
