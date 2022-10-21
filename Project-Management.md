@@ -12,10 +12,10 @@ Juliette Madinier - Maroua Soltani - Thomas Luton
 ### Daily meeting
 
 Every morning, the devs team meet up during a short time.
-All the members of the team have to tell 3 things
-What did i do yesterday
-What i will do today
-Did i get any issues
+All the members of the team have to tell 3 things :
+* What did i do yesterday
+* What i will do today
+* Did i get any issues
 
 ### Sprint planning
 
