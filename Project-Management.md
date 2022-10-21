@@ -29,4 +29,6 @@ At the end of the sprint planning, we must identify:
 
 ### Sprint review
 
+Is a formal meeting between a Scrum team member that includes a scrum master, a product owner, developers (or development team), and stakeholders. The main motive is to assess the product’s progress and likely completion date. It is also to review completed work and determine whether additional changes are needed.
+
 ### Retrospective
