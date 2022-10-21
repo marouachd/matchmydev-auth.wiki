@@ -8,6 +8,8 @@ Frank Marshall
 Juliette Madinier - Maroua Soltani - Thomas Luton
 
 ## Scrum rituals
+For this project, we decided to use Scrum, an agile framework based on 2-weeks iterations. This framework is very efficient to build complexe products with a fast time to market. Also, it is very helpful and efficient when it comes to adapt IT solutions to business needs in real time. 
+Those benefits come from its 4 rituals, which are detailed below. 
 
 ### Daily meeting
 
