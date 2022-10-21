@@ -13,6 +13,14 @@ Juliette Madinier - Maroua Soltani - Thomas Luton
 
 ### Sprint planning
 
+It is a meeting that must last a maximum of 2x number of sprint weeks, 
+for example for a 2-week sprint the sprint planning must last 4 hours.
+
+It is prepared by the PO, animated by the Scrum Master and the entire Scrum team must attend.
+At the end of the sprint planning, we must identify:
+* sprint backlog: all of the US that the team agrees to deliver at the end of the sprint
+* sprint goal: clarified sprint expectations
+
 ### Sprint review
 
 ### Retrospective
