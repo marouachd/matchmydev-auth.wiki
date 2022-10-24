@@ -17,4 +17,4 @@ Using the zoning, we display precisely every element in every bloc of our diagra
 ## Step #3 : Static Mock up
 We do a first static mock up, at this step we have to implement the graphism.
 We retrieved the graphical charter of Matchmydev and we will take it in consideration for our mock up.
-**Graphical charter link:** https://docs.google.com/presentation/d/1Qnaewt9YcsMf1rfcOCMnXvie7jGucrEh/edit#slide=id.p2
+> **Graphical charter link:** https://docs.google.com/presentation/d/1Qnaewt9YcsMf1rfcOCMnXvie7jGucrEh/edit#slide=id.p2
