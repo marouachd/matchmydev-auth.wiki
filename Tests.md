@@ -2,7 +2,7 @@
 # What's test?
 
  A test is a scenario with input data, expected results and obtained results!
- Basiccaly testing is to compare obtained results to expected results. 
+ Basically testing is to compare obtained results to expected results. 
 
 # Why testing ?  
 
@@ -16,3 +16,15 @@ User Acceptance Testing is a type of testing performed by the end user or the cl
 # Acceptance criteria: 
 
 Acceptance criteria (AC) are the conditions that a software product must meet to be accepted by a user, a customer, or other systems. They are unique for each user story and define the feature behavior from the end-user's perspective
+
+**For the sign up page we will test :**
+
+* If we will be able to access to matchmydev, redirected to sign-in and having the sucess message "Sign-up successful, you can now sign-in." when all inputs are valide. 
+
+* If an error message "Password does not match requirements." will appear when I input matching collaborator identifier and email, and non compliant password.
+
+* If an error message "Required field." will appear if we let required field empty.
+
+* If an error message "No profile found with given identifier and/or email."will appear when we will try to sign up with an unvailable profile. 
+
+* If an an error message "You already have signed-up with given identifier and email." will appear when we will try to sign up with a profile already signed up.
