@@ -11,7 +11,8 @@
 - Improve product quality
 
 # UAT : User Acceptance Test:
-User Acceptance Testing is a type of testing performed by the end user or the client to verify/accept the software system before moving the software application to the production environment. 
+User Acceptance Testing is a type of testing performed by the end user or the client to verify/accept the software system before moving the software application to the production environment.
+And this will be the type of test that we will apply to our interfaces to be able to confirm the quality.
 
 # Acceptance criteria: 
 
