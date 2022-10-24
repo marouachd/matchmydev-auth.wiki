@@ -21,6 +21,7 @@ All the members of the team have to tell 3 things :
 
 ### Sprint planning
 
+
 It is a meeting that must last a maximum of 2x number of sprint weeks, 
 for example for a 2-week sprint the sprint planning must last 4 hours.
 
@@ -38,3 +39,10 @@ Is a formal meeting between a Scrum team member that includes a scrum master, a 
 Sprint Retrospective meeting happens after the Sprint Review meeting. Sprint Retrospective is the last meeting of the sprint or cycle. The scope of actual improvement gets discussed regarding people & relations, processes & practices, and the Definition of Done. It can also be called an improvement meeting conducted to identify the potential errors and mistakes in the past and correct them.
 
 >> Sprint Review focuses on the product, while Sprint Retrospective focuses on the process. Sprint Review is concerned primarily with optimizing and maximizing product value, whereas Sprint Retrospective is involved with people, processes, and tools.
+
+
+##Collaborative tools
+Every members of the team use GitHub on this project to : 
+* Share the code and follow/manage the several versions
+* Manage the tasks and assign them to the team members
+* Write down the projects documentation
