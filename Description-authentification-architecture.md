@@ -6,8 +6,8 @@ Authentication is the process of recognizing a user's identity. It runs at the s
 
 # -Second Layer is named 'business layer':
 The business layer is in charge of the logical decisions, which allows the site to be dynamic. To do this, the business layer uses 2 tools. 
-First, it take in charge of the datas calls and receiving. Once it received the datas, it treats them. 
-Second, it executes function.
+* First, it takes in charge of the datas calls and receiving. Once it received the datas, it treats them. 
+* Second, it executes functions.
 
 # -Third layer is named 'DataBase':
 The database has 3 main responsabilities :
