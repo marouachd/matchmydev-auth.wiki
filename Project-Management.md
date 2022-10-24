@@ -41,7 +41,7 @@ Sprint Retrospective meeting happens after the Sprint Review meeting. Sprint Ret
 >> Sprint Review focuses on the product, while Sprint Retrospective focuses on the process. Sprint Review is concerned primarily with optimizing and maximizing product value, whereas Sprint Retrospective is involved with people, processes, and tools.
 
 
-##Collaborative tools
+## Collaborative tools
 Every members of the team use GitHub on this project to : 
 * Share the code and follow/manage the several versions
 * Manage the tasks and assign them to the team members
