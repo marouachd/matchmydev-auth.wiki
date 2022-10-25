@@ -16,4 +16,4 @@ The database has 3 main responsabilities :
 * Provide datas to business layer
  
 ## Schema
-![20221019_165159](https://user-images.githubusercontent.com/113924387/196726947-cc988b9d-ab3b-405f-8b1e-258104d4e1fe.jpg)
+![IMG_20221025_141751](https://user-images.githubusercontent.com/108141551/197771199-6fe14b60-73d2-4904-b0de-dac321ad14ad.jpg)
