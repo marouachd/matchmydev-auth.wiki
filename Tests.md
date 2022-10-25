@@ -1,8 +1,8 @@
 
 # What's test?
 
- A test is a scenario with input data, expected results and obtained results!
- Basically testing is to compare obtained results to expected results. 
+ In a web application a test is a scenario that challenges the application with input data, expected results and obtained results!
+ Basically testing is to compare obtained results to expected results. The test is successful if both results are the same.
 
 # Why testing ?  
 
