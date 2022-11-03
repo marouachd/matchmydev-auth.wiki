@@ -22,3 +22,11 @@ It appear when user mistypes the URL OR when user input unmatching collaborator 
 ## 500: 
 
 The 500 error, with its Internal Server Error message, indicates an internal server error in the http communication protocol. The Web server then encounters a difficulty in finding a Web page, without being able to precisely identify the source of the problem.
+
+# How we will going to handle errors 
+
+For each of the errors we will proceed the same way : 
+Once an error is identified a page will appear to explain wich error is occured and display the appropriate message.
+
+
+
