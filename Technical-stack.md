@@ -21,6 +21,6 @@ It will help us to create a responsive features.
 
 ### Javascript
 
-
+JavaScript (JS) is a lightweight, interpreted, or just-in-time compiled programming language with first-class functions.
 Javascript will be useful for transform our application to a dynamic application, we gonna use the power of javascript to make a little framework.
 It will allow us to make frontend validation.
