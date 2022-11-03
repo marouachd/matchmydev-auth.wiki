@@ -1,7 +1,10 @@
+For the conception of MatchMyDev, a team of 15 developpers has been create. We split developpers into 4 groups and 1 product owner. 
+Thus we choosed to work with microservices and MPA architecture between our 4 features.
+
 # MicroServices
 
-MicroServices architecture is an architecture style use in application conception. It allow the decomposition of the application to independant components, each component have its own responsability.
-Split the application into several features (one for each responsability identified), allow us to split the work into several teams.
+MicroServices architecture is an architecture style used in application conception. It allow the decomposition of the application to independant components, each component have its own responsability.
+Spliting the application into several features (one for each responsability identified), allow us to split the work into several teams.
 We can easily add new feature too.
 
 # Frontend
