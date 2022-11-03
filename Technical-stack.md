@@ -16,11 +16,10 @@ It helps us to control the text color, font style, the spacing between paragraph
 
 ### Bootstrap
 
-Bootstrap is a CSS framework.
-It will help us to create a responsive features.
+Bootstrap is a CSS framework, that help developpers to create beautiful and responsive features, with a minimum of CSS code. We will use this framework to implement quickly and easily cool design patterns in our app. Furthermore, as the other teams of the main project also use bootstrap, it will simplify the design harmonization between our apps.
 
 ### Javascript
 
 JavaScript (JS) is a lightweight, interpreted, or just-in-time compiled programming language with first-class functions.
-Javascript will be useful for transform our application to a dynamic application, we gonna use the power of javascript to make a little framework.
+Javascript will be useful to transform our application to a dynamic application, we gonna use the power of javascript to make a little framework.
 It will allow us to make frontend validation.
