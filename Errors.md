@@ -3,25 +3,22 @@
 
 # Example of the errors a user might meet while using our application:
 
-        ## 401: UNUTHORIZED
+## 401: UNUTHORIZED
 
-        HTTP response status code 401 Unauthorized indicates that the request was not made because valid credentials for the targeted resource are 
-        missing.
-        It appear once user input existing collaborator identifier and email, and compliant password.
+HTTP response status code 401 Unauthorized indicates that the request was not made because valid credentials for the targeted resource are missing.
+It appear once user input existing collaborator identifier and email, and compliant password.
 
-       ## 403: FORBIDEN
+## 403: FORBIDEN
 
-       Is the error which means the page or resource client were trying to reach is absolutely banned.
-       It appear once user input matching collaborator identifier and email, and compliant password when he is already signed up.
+Is the error which means the page or resource client were trying to reach is absolutely banned.
+It appear once user input matching collaborator identifier and email, and compliant password when he is already signed up.
 
-      ## 404: NOT FOUND
+## 404: NOT FOUND
 
-       Is the most commonly seen in client side. The server serve by displaying a 404-html page when its server does not find anything on the desired 
-       location.
+Is the most commonly seen in client side. The server serve by displaying a 404-html page when its server does not find anything on the desired location.
 
-       It appear when user mistypes the URL OR when user input unmatching collaborator identifier and email, and compliant password or not.
+It appear when user mistypes the URL OR when user input unmatching collaborator identifier and email, and compliant password or not.
 
-      ## 500: 
+## 500: 
 
-     The 500 error, with its Internal Server Error message, indicates an internal server error in the http communication protocol. The Web server then 
-     encounters a difficulty in finding a Web page, without being able to precisely identify the source of the problem.
+The 500 error, with its Internal Server Error message, indicates an internal server error in the http communication protocol. The Web server then encounters a difficulty in finding a Web page, without being able to precisely identify the source of the problem.
