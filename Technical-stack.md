@@ -4,19 +4,23 @@ A tech stack is a combination of software, programming languages, frameworks, an
 
 ### HTML
 
-We will use html to structure the interfaces of our application
+HTML (HyperText Markup Language) is the most basic building block of the Web. It defines the meaning and structure of web content.
+We will use html to structure the interfaces of our application,
 it will help us to make our sign-up and sign-in forms.
 
 ### CSS
 
+Cascading Style Sheets (CSS) is a language used to describe the presentation of a document written in HTML.
 CSS will help us to personnalise the style of the graphic charter. 
 It helps us to control the text color, font style, the spacing between paragraphs, sizing of forms, layout designs, and many more.
 
 ### Bootstrap
 
-Because it will help us to create a responsive features.
+Bootstrap is a CSS framework.
+It will help us to create a responsive features.
 
 ### Javascript
+
 
 Javascript will be useful for transform our application to a dynamic application, we gonna use the power of javascript to make a little framework.
 It will allow us to make frontend validation.
