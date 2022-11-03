@@ -4,6 +4,10 @@ The authentification architecture is composed of 3 layers : Single Sign On : SSO
 The presentation layer represents the interface that will be displayed to the client to allow him to access the application.
 Authentication is the process of recognizing a user's identity. It runs at the start of an application and validates users to ensure that they meet all security requirements.
 
+## Single page application
+
+SPA is a type of frontend architecture, all the application will be on the same web page.
+
 # -Second Layer is named 'business layer':
 The business layer is in charge of the logical decisions, which allows the site to be dynamic. To do this, the business layer uses 2 tools. 
 * First, it takes in charge of the datas calls and receiving. Once it received the datas, it treats them. 
