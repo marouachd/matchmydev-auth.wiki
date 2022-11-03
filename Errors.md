@@ -28,10 +28,10 @@ The 500 error, with its Internal Server Error message, indicates an internal ser
 For each of the errors we will proceed the same way : 
 Once an error is identified a page will appear to explain wich error is occured and display the appropriate message.
 
-* . 401 :  "No profile found with given identifier and/or email."
-* . 403 :  "You already have signed-up with given identifier and email."
-* . 404 :  "No profile found with given identifier and/or email." // "Page Not found"
-* . 500 : " " 
+*401 :  "No profile found with given identifier and/or email."
+*403 :  "You already have signed-up with given identifier and email."
+*404 :  "No profile found with given identifier and/or email." // "Page Not found"
+*500 : " " 
 
 
 
