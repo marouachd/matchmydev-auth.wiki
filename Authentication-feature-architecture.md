@@ -22,3 +22,11 @@ The database has 3 main responsabilities :
  
 ## Schema
 ![IMG_20221025_141751](https://user-images.githubusercontent.com/108141551/197771199-6fe14b60-73d2-4904-b0de-dac321ad14ad.jpg)
+
+
+# The API REST
+For this project, we decided to use the API REST organization.
+### What is the API REST ?
+The API Rest is a SOA, Service Oriented Architecture. The API Rest organization will impact the communication between the client and the services and the datas transfer. To make this communication easier between several stakeholder, the API Rest involves standard formats : thus, the communication between everyone is easy even though every stakeholder has its own stack.
+The most used format is called JSON, as it is very intuitive and efficient compared to the other formats.
+### Why did we decide to use it on our project ?
