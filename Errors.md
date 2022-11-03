@@ -1,4 +1,4 @@
-## 401:unauthorized
+## 401: UNUTHORIZED
 
 HTTP response status code 401 Unauthorized indicates that the request was not made because valid credentials for the targeted resource are missing
 
