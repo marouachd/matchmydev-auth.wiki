@@ -18,4 +18,5 @@ Because it will help us to create a responsive features.
 
 ### Javascript
 
-
+Javascript will be useful for transform our application to a dynamic application, we gonna use the power of javascript to make a little framework.
+It will allow us to make frontend validation.
