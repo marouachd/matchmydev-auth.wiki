@@ -7,7 +7,7 @@ Authentication is the process of recognizing a user's identity. It runs at the s
 ## Single page application
 
 SPA is a type of frontend architecture, all the application will be on the same web page.
-We will use SPA architecture because ?????
+We will use SPA architecture because they can cost less than traditional MPA sites, and they demand less time from developers because they can use repetitive layouts and act as "content on demand" apps.
 
 # -Second Layer is named 'business layer':
 The business layer is in charge of the logical decisions, which allows the site to be dynamic. To do this, the business layer uses 2 tools. 
