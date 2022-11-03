@@ -30,5 +30,4 @@ For this project, we decided to use the API REST organization.
 The API Rest is a SOA, Service Oriented Architecture. The API Rest organization will impact the communication between the client and the services and the datas transfer. To make this communication easier between several stakeholder, the API Rest involves standard formats : thus, the communication between everyone is easy even though every stakeholder has its own stack.
 The most used format is called JSON, as it is very intuitive and efficient compared to the other formats.
 ### Why did we decide to use it on our project ?
--> faciliter la communication entre nos 4 app
--> les contraintes de l'architecture RST lui permettent d'être plus fiable
+As mentionned above, we decided to use the API REST architecture with the JSON format. This will be practical do make the communication between the 4 apps of the Match My Dev project easier. Since the architecture and the formar are highly restrictive, the entire projet and its communication between the apps will be more reliable.
