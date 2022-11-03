@@ -3,8 +3,8 @@ Dictionnaire des données : ENTITE ACCOUNT
  
 |Conceptual name of the property  | Generic data type | Management rules |
 |---------------------------------|-------------------|------------------|
-|Identifier                       |      Texte        |   Obligatory     |  
-|Email                            |      Texte        |   Obligatory     |
+|Internal identifier              |      Texte        |   Obligatory     |  
+|Internal email                   |      Texte        |   Obligatory     |
 |Password                         |      Texte        |   Obligatory     |
 
 
