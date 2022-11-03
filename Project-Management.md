@@ -46,3 +46,7 @@ Every members of the team use GitHub on this project to :
 * Share the code and follow/manage the several versions
 * Manage the tasks and assign them to the team members
 * Write down the projects documentation
+
+### Good practices 
+To enhance our productivity, we will use a serie of good practices on this project:
+* Name of the commits : begin with the number of issues they are related to
