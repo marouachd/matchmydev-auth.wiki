@@ -1,7 +1,7 @@
 # What's an error 
 An error is an act or condition of ignorant or imprudent deviation from a code of behavior, it can be something done or written by accident that is not correct, not accurate, or does not give the right result.
 
-####  Example of the errors a user might meet while using our application:
+**Example of the errors a user might meet while using our application:**
 
 ## 401: UNAUTHORIZED
 
