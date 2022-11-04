@@ -8,7 +8,8 @@ The client has to validate every step before the developpers team goes into the 
 
 ## Step #1 : zoning
 We decide where main zones of our future interface will be (ex : the menu, an introduction, the products, the footer). We formalize it with a diagram, that will only display solid blocs with relevant names to show the area where our elements will stand on the screen. The client validated this zoning version 
-![Smartphone](https://user-images.githubusercontent.com/108141551/197805625-09e2a9bf-793a-4200-ad71-cbe913903de3.png)
+![zoningSignUp](https://user-images.githubusercontent.com/108141551/200014528-02b64501-d5d2-43c8-94cf-2f9636417cbc.png)
+
 
 ## Step #2 : Wireframe
 Only occures when the client/PO validated the zoning.
