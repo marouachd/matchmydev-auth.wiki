@@ -17,7 +17,7 @@ Is the error which means the page or resource client were trying to reach is abs
 
 Is the most commonly seen in client side. The server serve by displaying a 404-html page when its server does not find anything on the desired location.
 
-## 500: 
+## 500: INTERNAL SERVER ERROR
 
 The 500 error, with its Internal Server Error message, indicates an internal server error in the http communication protocol. The Web server then encounters a difficulty in finding a Web page, without being able to precisely identify the source of the problem.
 
