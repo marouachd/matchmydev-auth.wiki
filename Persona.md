@@ -1,3 +1,9 @@
+In an company, the app Match My Dev will be usefull for 4 persona : 
+* The Managers
+* The HR
+* The developpers
+* The Tech leads
+
 ## Manager
 ### Frustration
 1. Can't change or get back identifier
