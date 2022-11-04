@@ -22,7 +22,7 @@ To make this communication easier between several stakeholder, the API Rest invo
 The most used format is called JSON, as it is very intuitive and efficient compared to the other formats.
 
 ### Why did we decide to use it on our project ?
-As mentionned above, we decided to use the API REST architecture with the JSON format. This will be practical do make the communication between the 4 apps of the Match My Dev project easier. Since the architecture and the formar are highly restrictive, the entire projet and its communication between the apps will be more reliable.
+As mentionned above, we decided to use the API REST architecture with the JSON format. This will be practical do make the communication between the 4 apps of the Match My Dev project easier. Since the architecture and the format are highly restrictive, the entire projet and its communication between the apps will be more reliable.
 
 # Third layer is named 'DataBase':
 The database has 3 main responsabilities :
