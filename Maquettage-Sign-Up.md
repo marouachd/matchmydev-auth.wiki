@@ -1,3 +1,4 @@
 ## Zoning
-## Zoning
-## Zoning
+## Wireframe
+## Static mock up
+## Prototype
