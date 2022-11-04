@@ -8,3 +8,8 @@ Dictionnaire des données : ENTITE ACCOUNT
 |Password                         |      Texte        |   required, pattern = length [8, 42] + at least 1 upper and lower letter, at least 1 digit, at least 1 of %*!     |
 
 
+ENTITE ROLES
+
+|Conceptual name of the property  | Generic data type | Management rules |
+|---------------------------------|-------------------|------------------|
+|Role | Texte | |
