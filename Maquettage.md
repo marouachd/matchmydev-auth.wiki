@@ -1,11 +1,9 @@
-
-
-## What is a maquettage ?
 A mock up will precisely describe a projects user interface, the purpose is to make the communication easier and more precise between the developpers team and the client. There is 4 main steps : 
 * Zoning
 * Wireframe
 * Mock Up
 * Prototyping
+
 The client has to validate every step before the developpers team goes into the next one.
 
 ## Step #1 : zoning
