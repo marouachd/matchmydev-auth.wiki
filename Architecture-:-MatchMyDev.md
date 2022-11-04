@@ -12,4 +12,5 @@ We can easily add new feature too.
 ## Multiple pages application
 
 MPA is a style of frontend architecture, it involves that the app will be on several web pages. As we are split into several independant team, this architecture is very practical : each team can work on one page.
+
 ⚠️ The MPA architecture only apply to the main project Match My Dev. This architecture isn't used for our specific feature "Authentication", please check out [this page](https://github.com/marouachd/matchmydev-auth/wiki/Architecture-:-MatchMyDev---Auth) to learn more about it !
