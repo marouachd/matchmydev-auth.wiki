@@ -1,4 +1,4 @@
-This page will describe the architecture of our feature, the Authentication. It is composed of the 3 SSO layers : Single Sign On
+This page will describe the architecture of our feature, the Authentication. It is composed of the 3 SSO layers : Single Sign On. 
 
 # First Layer is named 'presentation':
 The presentation layer represents the interface that will be displayed to the client to allow him to access the application.
