@@ -23,6 +23,6 @@ We retrieved the graphical charter of Matchmydev and we will take it in consider
 (https://marouachd.github.io/matchmydev-auth/mock-up/)
 
 ## Step #4 : Prototype
-Based on static mock up, we do a prototype which adds dynamism. 
+Based on the static mock up, we make a prototype which adds dynamism. 
 We use javascript and framework to transform our app into a dynamic app. Our prototype is available on this page :
 (https://marouachd.github.io/matchmydev-auth/front-vanilla/)
