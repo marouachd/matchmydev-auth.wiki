@@ -6,18 +6,19 @@ A mock up will precisely describe a projects user interface, the purpose is to m
 * Wireframe
 * Mock Up
 * Prototyping
+The client has to validate every step before the developpers team goes into the next one.
 
 ## Step #1 : zoning
-We decide where main zones of our future interface will be (ex : the menu, an introduction, the products, the footer). We formalize it with a diagram, that will only display solid blocs with relevant names to show the area where our elements will stand on the screen.
+We decide where main zones of our future interface will be (ex : the menu, an introduction, the products, the footer). We formalize it with a diagram, that will only display solid blocs with relevant names to show the area where our elements will stand on the screen. The client validated this zoning version 
 ![Smartphone](https://user-images.githubusercontent.com/108141551/197805625-09e2a9bf-793a-4200-ad71-cbe913903de3.png)
 
 ## Step #2 : Wireframe
 Only occures when the client/PO validated the zoning.
-Using the zoning, we display precisely every element in every bloc of our diagram. We don't need to implement the graphism yet. For exemple, the main bloc "Footer" will be replaced by the element it containes : list of pages, logo, RGPD, etc. 
-![MatchMyDev-auth-wireframe](https://user-images.githubusercontent.com/102598938/197806339-d1ac3831-0a16-429e-b8b5-f3ba073ae1fd.png)
+Using the zoning, we display precisely every element in every bloc of our diagram. We don't need to implement the graphism yet. For exemple, the main bloc "Footer" will be replaced by the element it containes : list of pages, logo, RGPD, etc. The client validated this wireframe :
+![MatchMyDev-auth-wireframe](https://user-images.githubusercontent.com/102598938/199946493-de0b15ce-c45f-4d02-979b-9dffd35bf7a0.png)
 
 
 ## Step #3 : Static Mock up
 We do a first static mock up, at this step we have to implement the graphism.
-We retrieved the graphical charter of Matchmydev and we will take it in consideration for our mock up.
-> **Graphical charter link:** https://docs.google.com/presentation/d/1Qnaewt9YcsMf1rfcOCMnXvie7jGucrEh/edit#slide=id.p2
+We retrieved the graphical charter of Matchmydev and we will take it in consideration for our mock up. Our static Mock Up is available on this page :
+(https://marouachd.github.io/matchmydev-auth/mock-up/)
