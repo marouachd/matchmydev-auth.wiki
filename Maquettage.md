@@ -19,10 +19,15 @@ Using the zoning, we display precisely every element in every bloc of our diagra
 
 ## Step #3 : Static Mock up
 We do a first static mock up, at this step we have to implement the graphism.
-We retrieved the graphical charter of Matchmydev and we will take it in consideration for our mock up. Our static Mock Up is available on this page :
+We retrieved the graphical charter of Matchmydev and we will take it in consideration for our mock up. An exemple of one of our Mock Up is available on this page :
 (https://marouachd.github.io/matchmydev-auth/mock-up/)
 
 ## Step #4 : Prototype
 Based on the static mock up, we make a prototype which adds dynamism. 
-We use javascript and framework to transform our app into a dynamic app. Our prototype is available on this page :
+We use javascript and framework to transform our app into a dynamic app. An exemple of one of our prototype is available on this page :
 (https://marouachd.github.io/matchmydev-auth/front-vanilla/)
+
+#Our pages to Mock-Up
+We currently have built the maquettage of two of our pages : 
+* [Sign In](https://github.com/marouachd/matchmydev-auth/wiki/Maquettage-Sign-In)
+* [Sign Up](https://github.com/marouachd/matchmydev-auth/wiki/Maquettage-Sign-Up)
