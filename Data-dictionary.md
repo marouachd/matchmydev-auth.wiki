@@ -14,4 +14,4 @@ ENTITE ROLES
 
 |Conceptual name of the property  | Generic data type | Management rules |
 |---------------------------------|-------------------|------------------|
-|Role | Texte | Required |
+|Role | Texte | Required, 3 roles : ROLE_DEV, ROLE_TECH_LEAD, ROLE_MANAGER |
