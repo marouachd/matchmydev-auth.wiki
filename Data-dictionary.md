@@ -1,5 +1,7 @@
 
 Dictionnaire des données : ENTITE ACCOUNT
+
+With the authentication activity comes many data, that have very precise pattern. Here is a dictionnary of what are the data we use, their type, their pattern and other specification. 
  
 |Conceptual name of the property  | Generic data type | Management rules |
 |---------------------------------|-------------------|------------------|
@@ -12,4 +14,4 @@ ENTITE ROLES
 
 |Conceptual name of the property  | Generic data type | Management rules |
 |---------------------------------|-------------------|------------------|
-|Role | Texte | |
+|Role | Texte | Required |
