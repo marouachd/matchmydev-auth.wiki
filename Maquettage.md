@@ -27,7 +27,13 @@ Based on the static mock up, we make a prototype which adds dynamism.
 We use javascript and framework to transform our app into a dynamic app. An exemple of one of our prototype is available on this page :
 (https://marouachd.github.io/matchmydev-auth/front-vanilla/)
 
-# Our pages to Mock-Up
-We currently have built the maquettage of two of our pages : 
-* [Sign In](https://github.com/marouachd/matchmydev-auth/wiki/Maquettage-Sign-In)
-* [Sign Up](https://github.com/marouachd/matchmydev-auth/wiki/Maquettage-Sign-Up)
+# Our Mock-Up
+
+## HomePage
+![HomeWireframe](https://user-images.githubusercontent.com/102598938/224282142-0f85cd82-5481-4586-8f65-c54b2edd0670.png)
+
+## Sign In
+![SignInWireframe](https://user-images.githubusercontent.com/102598938/224282955-7870c509-4e27-45d8-a2b3-f963c8c837f4.png)
+
+## AccountList
+![AccountList Wireframe resp](https://user-images.githubusercontent.com/102598938/224284339-2373c183-e220-40d9-b964-f0e58e20448a.png)
